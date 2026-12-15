@@ -7,5 +7,5 @@ printf("enter values for x1,y1,x2,y2");
 scanf("%d%d%d%d",&x1,&y1,&x2,&y2);
 dist=((x2-x1)*(x2-x1))+((y2-y1)*(y2-y1));
 answer=sqrt(dist);
-printf("the answer is %d",answer);
+printf("the answer is %d\n",answer);
 }
