@@ -2,7 +2,7 @@
 void main()
 {
 int num1,num2,num3,small;
-printf("\nenter three numbers");
+printf("\nenter three numbers\n");
 scanf("%d%d%d",&num1,&num2,&num3);
 if(num1<num2)
 {
@@ -26,5 +26,5 @@ else
 small=num3;
 }
 }
-printf("\nsmallest number=%d",small);
+printf("\nsmallest number=%d\n",small);
 }
