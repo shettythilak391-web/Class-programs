@@ -1,0 +1,46 @@
+#include<stdio.h>
+void main()
+{
+int a[10][10],b[10][10],c[10][10],i,j,m,n,p,q;
+printf("enter order of matrix A");
+scanf("%d%d",&p,&q);
+
+
+
+
+
+printf("enter elements for matrix A");
+for(i=0;i<p;i++)
+{
+for(j=0;j<q;j++)
+{
+scanf("%d",&a[i][j]);
+}
+}
+printf("enter order of matrix B");
+scanf("%d%d",&m,&n);
+printf("enter elements for matrix B");
+for(i=0;i<m;i++)
+{
+for(j=0;j<n;j++)
+{
+scanf("%d",&b[i][j]);
+}
+}
+printf("addition");
+for(i=0;i<p;i++)
+{
+for(j=0;j<m;j++)
+{
+c[i][j]=a[i][j]+b[i][j];
+}
+}
+printf("the result is");
+for(i=0;i<p;i++)
+{
+for(j=0;j<m;j++)
+{
+printf("%d",c[i][j]);
+}
+}
+}
