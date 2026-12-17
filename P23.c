@@ -26,5 +26,5 @@ else
 small=num3;
 }
 }
-printf("\nsmallest number=%d\n",small);
+printf("\nsmallest number=%d",small);
 }
