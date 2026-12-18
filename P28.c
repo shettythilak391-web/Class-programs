@@ -8,5 +8,5 @@ for(i=1;i<=n;i++)
 {
 sum=sum+i;
 }
-printf("sum of natural numbers=%d\n",sum);
+printf("sum of natural numbers=%d",sum);
 }
