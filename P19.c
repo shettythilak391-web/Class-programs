@@ -10,6 +10,6 @@ printf("eligible to vote");
 }
 else
 {
-printf("not eligible to vote\n");
+printf("not eligible to vote");
 }
 }
