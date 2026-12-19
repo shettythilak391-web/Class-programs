@@ -9,7 +9,7 @@ for(i=0;i<n;i++)
 {
 scanf("%d",&a[i]);
 }
-printf("enter element to be searched\n");
+printf("enter element to be searched");
 scanf("%d",&key);
 low=0;
 high=n-1;
