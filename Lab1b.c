@@ -9,5 +9,5 @@ if (j2>longest)
 longest=j2;
 if (j3>longest)
 longest=j3;
-printf("the longest distance=%d\n",longest);
+printf("the longest distance=%d",longest);
 }
