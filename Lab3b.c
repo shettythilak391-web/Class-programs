@@ -8,7 +8,7 @@ printf("enter the coefficients");
 scanf("%f%f%f",&a,&b,&c);
 if(a==0)
 {
-printf("roots are not possible");
+printf("roots are not possible\n");
 exit(0);
 }
 det=b*b-4*a*c;
