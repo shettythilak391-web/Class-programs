@@ -7,5 +7,5 @@ scanf("%d",&a);
 printf("enter value for b");
 scanf("%d",&b);
 sum=a+b;
-printf("sum of a&b is=%d\n",sum);
+printf("sum of a&b is=%d",sum);
 }
