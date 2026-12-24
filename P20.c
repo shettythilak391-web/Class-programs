@@ -10,6 +10,6 @@ printf("number is positive");
 }
 else
 {
-printf("number is negative");
+printf("number is negative\n");
 }
 }
