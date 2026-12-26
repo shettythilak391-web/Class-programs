@@ -2,7 +2,7 @@
 void main()
 {
 int marks;
-printf("enter marks of the student\n");
+printf("enter marks of the student");
 scanf("%d",&marks);
 if (marks>90)
 printf("distinction");
