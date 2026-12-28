@@ -10,7 +10,7 @@ scanf("%d",&a[i]);
 printf("the elements entered in array are\n");
 for(i=0;i<n;i++)
 printf("%d\t",a[i]);
-printf("elements of array in reverse order are\n");
+printf("elements of array in reverse order are");
 for(i=n-1;i>=0;i--)
 printf("%d\t",a[i]);
 }
